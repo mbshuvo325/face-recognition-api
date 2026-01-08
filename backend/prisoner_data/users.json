@@ -1,0 +1,12 @@
+{
+  "123456789": {
+    "prisoner_id": "PID1001",
+    "phone_number": "123456789",
+    "face_registered": true
+  },
+  "5367465454": {
+    "prisoner_id": "PID1002",
+    "phone_number": "5367465454",
+    "face_registered": true
+  }
+}

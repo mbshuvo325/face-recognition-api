@@ -1,0 +1,1312 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      The system is: Linux - 6.6.87.1-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/3.31.6/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/3.31.6/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a08cc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a08cc.dir/build.make CMakeFiles/cmTC_a08cc.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K'
+        Building C object CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Debian 15.2.0-7) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a08cc.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a08cc.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccbeIL2m.s
+        GNU C23 (Debian 15.2.0-7) version 15.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/15/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 0138447ad7686a7d77c8a800651e1177
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a08cc.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o /tmp/ccbeIL2m.s
+        GNU assembler version 2.45 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.45
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_a08cc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a08cc.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Debian 15.2.0-7) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a08cc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a08cc.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAcyJLQ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a08cc /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 15.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAcyJLQ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a08cc /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Debian) 2.45
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a08cc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a08cc.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -o cmTC_a08cc
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/15/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/15/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a08cc/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_a08cc.dir/build.make CMakeFiles/cmTC_a08cc.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-JSqq4K']
+        ignore line: [Building C object CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Debian 15.2.0-7) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a08cc.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a08cc.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccbeIL2m.s]
+        ignore line: [GNU C23 (Debian 15.2.0-7) version 15.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 0138447ad7686a7d77c8a800651e1177]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a08cc.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o /tmp/ccbeIL2m.s]
+        ignore line: [GNU assembler version 2.45 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.45]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_a08cc]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a08cc.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Debian 15.2.0-7) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a08cc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a08cc.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAcyJLQ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a08cc /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccAcyJLQ.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_a08cc] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 15.2.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAcyJLQ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_a08cc /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_a08cc.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15] ==> [/usr/lib/gcc/x86_64-linux-gnu/15]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/15;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Debian) 2.45
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6a359/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6a359.dir/build.make CMakeFiles/cmTC_6a359.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS'
+        Building CXX object CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Debian 15.2.0-7) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6a359.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_6a359.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccUVYunQ.s
+        GNU C++17 (Debian 15.2.0-7) version 15.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/15"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/15
+         /usr/include/x86_64-linux-gnu/c++/15
+         /usr/include/c++/15/backward
+         /usr/lib/gcc/x86_64-linux-gnu/15/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: e2c4880f7379c12961d08342940e7137
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6a359.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccUVYunQ.s
+        GNU assembler version 2.45 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.45
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_6a359
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6a359.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Debian 15.2.0-7) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_6a359' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_6a359.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccLNlEId.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_6a359 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 15.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccLNlEId.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_6a359 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Debian) 2.45
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_6a359' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_6a359.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_6a359
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/15]
+          add: [/usr/include/x86_64-linux-gnu/c++/15]
+          add: [/usr/include/c++/15/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/15] ==> [/usr/include/c++/15]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/15] ==> [/usr/include/x86_64-linux-gnu/c++/15]
+        collapse include dir [/usr/include/c++/15/backward] ==> [/usr/include/c++/15/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/15/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/15;/usr/include/x86_64-linux-gnu/c++/15;/usr/include/c++/15/backward;/usr/lib/gcc/x86_64-linux-gnu/15/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6a359/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_6a359.dir/build.make CMakeFiles/cmTC_6a359.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ObXLRS']
+        ignore line: [Building CXX object CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Debian 15.2.0-7) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6a359.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_6a359.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/ccUVYunQ.s]
+        ignore line: [GNU C++17 (Debian 15.2.0-7) version 15.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/15"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/15]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/15]
+        ignore line: [ /usr/include/c++/15/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: e2c4880f7379c12961d08342940e7137]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6a359.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccUVYunQ.s]
+        ignore line: [GNU assembler version 2.45 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.45]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_6a359]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6a359.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 15.2.0-7' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Debian 15.2.0-7) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_6a359' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_6a359.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccLNlEId.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_6a359 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccLNlEId.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_6a359] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 15.2.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccLNlEId.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_6a359 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_6a359.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15] ==> [/usr/lib/gcc/x86_64-linux-gnu/15]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/15;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Debian) 2.45
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/external/pybind11/tools/pybind11Common.cmake:287 (check_cxx_compiler_flag)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/external/pybind11/tools/pybind11Common.cmake:332 (_pybind11_return_if_cxx_and_linker_flags_work)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/external/pybind11/tools/pybind11Common.cmake:399 (_pybind11_generate_lto)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/external/pybind11/CMakeLists.txt:247 (include)"
+    checks:
+      - "Performing Test HAS_FLTO"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-C4RANC"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-C4RANC"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: ""
+    buildResult:
+      variable: "HAS_FLTO"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-C4RANC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_da3a3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_da3a3.dir/build.make CMakeFiles/cmTC_da3a3.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-C4RANC'
+        Building CXX object CMakeFiles/cmTC_da3a3.dir/src.cxx.o
+        /usr/bin/c++ -DHAS_FLTO  -flto -fno-fat-lto-objects -o CMakeFiles/cmTC_da3a3.dir/src.cxx.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-C4RANC/src.cxx
+        Linking CXX executable cmTC_da3a3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_da3a3.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_da3a3.dir/src.cxx.o -o cmTC_da3a3  -flto
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-C4RANC'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_sse4_instructions_executable_on_host.cmake:13 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:8 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_sse4"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build"
+    buildResult:
+      variable: "test_for_sse4_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_sse4 -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        gmake[1]: Nothing to be done for 'all'.
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_avx_instructions_executable_on_host.cmake:13 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:12 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_avx"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build"
+    buildResult:
+      variable: "test_for_avx_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_avx -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        gmake[1]: Nothing to be done for 'all'.
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_neon_available.cmake:14 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:16 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build"
+    buildResult:
+      variable: "test_for_neon_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        /usr/bin/gmake  -f CMakeFiles/neon_test.dir/build.make CMakeFiles/neon_test.dir/depend
+        gmake[2]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        cd /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/DependInfo.cmake
+        Dependee "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/DependInfo.cmake" is newer than depender "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/depend.internal".
+        Dependee "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/depend.internal".
+        Scanning dependencies of target neon_test
+        gmake[2]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        /usr/bin/gmake  -f CMakeFiles/neon_test.dir/build.make CMakeFiles/neon_test.dir/build
+        gmake[2]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        [ 50%] Building CXX object CMakeFiles/neon_test.dir/neon_test.cpp.o
+        /usr/bin/c++    -o CMakeFiles/neon_test.dir/neon_test.cpp.o -c /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon/neon_test.cpp
+        /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon/neon_test.cpp:3:2: error: #error "No NEON"
+            3 | #error "No NEON"
+              |  ^~~~~
+        gmake[2]: *** [CMakeFiles/neon_test.dir/build.make:78: CMakeFiles/neon_test.dir/neon_test.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        gmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/neon_test.dir/all] Error 2
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        gmake: *** [Makefile:91: all] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.31/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.31/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:331 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ENvYW0"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ENvYW0"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ENvYW0'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7c5b8/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7c5b8.dir/build.make CMakeFiles/cmTC_7c5b8.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ENvYW0'
+        Building C object CMakeFiles/cmTC_7c5b8.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -fPIE -o CMakeFiles/cmTC_7c5b8.dir/src.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ENvYW0/src.c
+        Linking C executable cmTC_7c5b8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7c5b8.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7c5b8.dir/src.c.o -o cmTC_7c5b8
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-ENvYW0'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindX11.cmake:693 (check_library_exists)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:394 (include)"
+    checks:
+      - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-xrtIx5"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-xrtIx5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "X11_LIB_X11_SOLO"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-xrtIx5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e48f8/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e48f8.dir/build.make CMakeFiles/cmTC_e48f8.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-xrtIx5'
+        Building C object CMakeFiles/cmTC_e48f8.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -fPIE -o CMakeFiles/cmTC_e48f8.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-xrtIx5/CheckFunctionExists.c
+        Linking C executable cmTC_e48f8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e48f8.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_e48f8.dir/CheckFunctionExists.c.o -o cmTC_e48f8  /usr/lib/x86_64-linux-gnu/libX11.so
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-xrtIx5'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindX11.cmake:708 (check_function_exists)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:394 (include)"
+    checks:
+      - "Looking for gethostbyname"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-DeCRWF"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-DeCRWF"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "CMAKE_HAVE_GETHOSTBYNAME"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-DeCRWF'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1817a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1817a.dir/build.make CMakeFiles/cmTC_1817a.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-DeCRWF'
+        Building C object CMakeFiles/cmTC_1817a.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -fPIE -o CMakeFiles/cmTC_1817a.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-DeCRWF/CheckFunctionExists.c
+        Linking C executable cmTC_1817a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1817a.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_1817a.dir/CheckFunctionExists.c.o -o cmTC_1817a
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-DeCRWF'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindX11.cmake:722 (check_function_exists)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:394 (include)"
+    checks:
+      - "Looking for connect"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-76is81"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-76is81"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "CMAKE_HAVE_CONNECT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-76is81'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_519ee/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_519ee.dir/build.make CMakeFiles/cmTC_519ee.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-76is81'
+        Building C object CMakeFiles/cmTC_519ee.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -fPIE -o CMakeFiles/cmTC_519ee.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-76is81/CheckFunctionExists.c
+        Linking C executable cmTC_519ee
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_519ee.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_519ee.dir/CheckFunctionExists.c.o -o cmTC_519ee
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-76is81'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindX11.cmake:731 (check_function_exists)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:394 (include)"
+    checks:
+      - "Looking for remove"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-FXpzij"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-FXpzij"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "CMAKE_HAVE_REMOVE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-FXpzij'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dacd5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dacd5.dir/build.make CMakeFiles/cmTC_dacd5.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-FXpzij'
+        Building C object CMakeFiles/cmTC_dacd5.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -fPIE -o CMakeFiles/cmTC_dacd5.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-FXpzij/CheckFunctionExists.c
+        Linking C executable cmTC_dacd5
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dacd5.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_dacd5.dir/CheckFunctionExists.c.o -o cmTC_dacd5
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-FXpzij'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindX11.cmake:740 (check_function_exists)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:394 (include)"
+    checks:
+      - "Looking for shmat"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Seu6BR"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Seu6BR"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "CMAKE_HAVE_SHMAT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Seu6BR'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_75f3b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_75f3b.dir/build.make CMakeFiles/cmTC_75f3b.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Seu6BR'
+        Building C object CMakeFiles/cmTC_75f3b.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -fPIE -o CMakeFiles/cmTC_75f3b.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Seu6BR/CheckFunctionExists.c
+        Linking C executable cmTC_75f3b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_75f3b.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_75f3b.dir/CheckFunctionExists.c.o -o cmTC_75f3b
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Seu6BR'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/find_blas.cmake:73 (CHECK_FUNCTION_EXISTS)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:601 (include)"
+    checks:
+      - "Looking for cblas_ddot"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-0sn4Ka"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-0sn4Ka"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "PKGCFG_HAVE_CBLAS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-0sn4Ka'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_53db3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_53db3.dir/build.make CMakeFiles/cmTC_53db3.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-0sn4Ka'
+        Building C object CMakeFiles/cmTC_53db3.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=cblas_ddot -fPIE -o CMakeFiles/cmTC_53db3.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-0sn4Ka/CheckFunctionExists.c
+        Linking C executable cmTC_53db3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_53db3.dir/link.txt --verbose=1
+        /usr/bin/ld: CMakeFiles/cmTC_53db3.dir/CheckFunctionExists.c.o: in function `main':
+        CheckFunctionExists.c:(.text+0x10): undefined reference to `cblas_ddot'
+        collect2: error: ld returned 1 exit status
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=cblas_ddot CMakeFiles/cmTC_53db3.dir/CheckFunctionExists.c.o -o cmTC_53db3
+        gmake[1]: *** [CMakeFiles/cmTC_53db3.dir/build.make:102: cmTC_53db3] Error 1
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-0sn4Ka'
+        gmake: *** [Makefile:134: cmTC_53db3/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CheckTypeSize.cmake:262 (check_include_file)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/find_blas.cmake:85 (check_type_size)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:601 (include)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-s7DOGj"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-s7DOGj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-s7DOGj'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7b62b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7b62b.dir/build.make CMakeFiles/cmTC_7b62b.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-s7DOGj'
+        Building C object CMakeFiles/cmTC_7b62b.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_7b62b.dir/CheckIncludeFile.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-s7DOGj/CheckIncludeFile.c
+        Linking C executable cmTC_7b62b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7b62b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7b62b.dir/CheckIncludeFile.c.o -o cmTC_7b62b
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-s7DOGj'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CheckTypeSize.cmake:263 (check_include_file)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/find_blas.cmake:85 (check_type_size)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:601 (include)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-YQhUd6"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-YQhUd6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-YQhUd6'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_97b0d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_97b0d.dir/build.make CMakeFiles/cmTC_97b0d.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-YQhUd6'
+        Building C object CMakeFiles/cmTC_97b0d.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_97b0d.dir/CheckIncludeFile.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-YQhUd6/CheckIncludeFile.c
+        Linking C executable cmTC_97b0d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_97b0d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_97b0d.dir/CheckIncludeFile.c.o -o cmTC_97b0d
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-YQhUd6'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CheckTypeSize.cmake:264 (check_include_file)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/find_blas.cmake:85 (check_type_size)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:601 (include)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Mq8bOQ"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Mq8bOQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Mq8bOQ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b0423/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b0423.dir/build.make CMakeFiles/cmTC_b0423.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Mq8bOQ'
+        Building C object CMakeFiles/cmTC_b0423.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_b0423.dir/CheckIncludeFile.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Mq8bOQ/CheckIncludeFile.c
+        Linking C executable cmTC_b0423
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b0423.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_b0423.dir/CheckIncludeFile.c.o -o cmTC_b0423
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-Mq8bOQ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckTypeSize.cmake:156 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CheckTypeSize.cmake:283 (__check_type_size_impl)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/find_blas.cmake:85 (check_type_size)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:601 (include)"
+    checks:
+      - "Check size of void*"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-kiuVsV"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-kiuVsV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "HAVE_SIZE_OF_VOID_PTR"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-kiuVsV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c0204/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c0204.dir/build.make CMakeFiles/cmTC_c0204.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-kiuVsV'
+        Building C object CMakeFiles/cmTC_c0204.dir/SIZE_OF_VOID_PTR.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_c0204.dir/SIZE_OF_VOID_PTR.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-kiuVsV/SIZE_OF_VOID_PTR.c
+        Linking C executable cmTC_c0204
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c0204.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_c0204.dir/SIZE_OF_VOID_PTR.c.o -o cmTC_c0204
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-kiuVsV'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckFunctionExists.cmake:93 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindBLAS.cmake:379 (check_function_exists)"
+      - "/usr/share/cmake-3.31/Modules/FindBLAS.cmake:423 (check_blas_libraries)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/find_blas.cmake:436 (find_package)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:601 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-T8lAtr"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-T8lAtr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils"
+      CMAKE_POSITION_INDEPENDENT_CODE: "True"
+    buildResult:
+      variable: "BLAS_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-T8lAtr'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a8e88/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a8e88.dir/build.make CMakeFiles/cmTC_a8e88.dir/build
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-T8lAtr'
+        Building C object CMakeFiles/cmTC_a8e88.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=sgemm_ -fPIE -o CMakeFiles/cmTC_a8e88.dir/CheckFunctionExists.c.o -c /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-T8lAtr/CheckFunctionExists.c
+        Linking C executable cmTC_a8e88
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a8e88.dir/link.txt --verbose=1
+        /usr/bin/ld: CMakeFiles/cmTC_a8e88.dir/CheckFunctionExists.c.o: in function `main':
+        CheckFunctionExists.c:(.text+0x10): undefined reference to `sgemm_'
+        collect2: error: ld returned 1 exit status
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=sgemm_ CMakeFiles/cmTC_a8e88.dir/CheckFunctionExists.c.o -o cmTC_a8e88
+        gmake[1]: *** [CMakeFiles/cmTC_a8e88.dir/build.make:102: cmTC_a8e88] Error 1
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/CMakeFiles/CMakeScratch/TryCompile-T8lAtr'
+        gmake: *** [Makefile:134: cmTC_a8e88/fast] Error 2
+        
+      exitCode: 2
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_sse4_instructions_executable_on_host.cmake:13 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:8 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_sse4"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build"
+    buildResult:
+      variable: "test_for_sse4_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_sse4 -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        gmake[1]: Nothing to be done for 'all'.
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_avx_instructions_executable_on_host.cmake:13 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:12 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_avx"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build"
+    buildResult:
+      variable: "test_for_avx_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_avx -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        gmake[1]: Nothing to be done for 'all'.
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_neon_available.cmake:14 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:16 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build"
+    buildResult:
+      variable: "test_for_neon_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        /usr/bin/gmake  -f CMakeFiles/neon_test.dir/build.make CMakeFiles/neon_test.dir/depend
+        gmake[2]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        cd /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/DependInfo.cmake
+        Dependee "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/DependInfo.cmake" is newer than depender "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/depend.internal".
+        Dependee "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/depend.internal".
+        Scanning dependencies of target neon_test
+        gmake[2]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        /usr/bin/gmake  -f CMakeFiles/neon_test.dir/build.make CMakeFiles/neon_test.dir/build
+        gmake[2]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        [ 50%] Building CXX object CMakeFiles/neon_test.dir/neon_test.cpp.o
+        /usr/bin/c++    -o CMakeFiles/neon_test.dir/neon_test.cpp.o -c /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon/neon_test.cpp
+        /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon/neon_test.cpp:3:2: error: #error "No NEON"
+            3 | #error "No NEON"
+              |  ^~~~~
+        gmake[2]: *** [CMakeFiles/neon_test.dir/build.make:78: CMakeFiles/neon_test.dir/neon_test.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        gmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/neon_test.dir/all] Error 2
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        gmake: *** [Makefile:91: all] Error 2
+        
+      exitCode: 2
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_sse4_instructions_executable_on_host.cmake:13 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:8 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_sse4"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build"
+    buildResult:
+      variable: "test_for_sse4_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_sse4 -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        gmake[1]: Nothing to be done for 'all'.
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build'
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/sse4_test_build/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_avx_instructions_executable_on_host.cmake:13 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:12 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_avx"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build"
+    buildResult:
+      variable: "test_for_avx_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_avx -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        gmake[1]: Nothing to be done for 'all'.
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build'
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/avx_test_build/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/check_if_neon_available.cmake:14 (try_compile)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/set_compiler_specific_options.cmake:16 (include)"
+      - "/home/oni/hiddenProjects/prisoner/dlib/dlib/CMakeLists.txt:31 (include)"
+    directories:
+      source: "/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon"
+      binary: "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build"
+    buildResult:
+      variable: "test_for_neon_worked"
+      cached: true
+      stdout: |
+        Change Dir: '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile
+        /usr/bin/cmake -S/home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon -B/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build --check-build-system CMakeFiles/Makefile.cmake 0
+        /usr/bin/cmake -E cmake_progress_start /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        /usr/bin/gmake  -f CMakeFiles/neon_test.dir/build.make CMakeFiles/neon_test.dir/depend
+        gmake[2]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        cd /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build /home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/DependInfo.cmake
+        Dependee "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/DependInfo.cmake" is newer than depender "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/depend.internal".
+        Dependee "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build/CMakeFiles/neon_test.dir/depend.internal".
+        Scanning dependencies of target neon_test
+        gmake[2]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        /usr/bin/gmake  -f CMakeFiles/neon_test.dir/build.make CMakeFiles/neon_test.dir/build
+        gmake[2]: Entering directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        [ 50%] Building CXX object CMakeFiles/neon_test.dir/neon_test.cpp.o
+        /usr/bin/c++    -o CMakeFiles/neon_test.dir/neon_test.cpp.o -c /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon/neon_test.cpp
+        /home/oni/hiddenProjects/prisoner/dlib/dlib/cmake_utils/test_for_neon/neon_test.cpp:3:2: error: #error "No NEON"
+            3 | #error "No NEON"
+              |  ^~~~~
+        gmake[2]: *** [CMakeFiles/neon_test.dir/build.make:78: CMakeFiles/neon_test.dir/neon_test.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        gmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/neon_test.dir/all] Error 2
+        gmake[1]: Leaving directory '/home/oni/hiddenProjects/prisoner/dlib/build/temp.linux-x86_64-cpython-313/dlib_build/neon_test_build'
+        gmake: *** [Makefile:91: all] Error 2
+        
+      exitCode: 2
+...
